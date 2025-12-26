@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ZENITH STR - Joki Game Terpercaya</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(180deg, #4facfe 0%, #00f2fe 45%, #0072ff 100%);
+            background-attachment: fixed;
+            color: white;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .profile-container {
+            text-align: center;
+            margin-top: 40px;
+            margin-bottom: 25px;
+        }
+
+        .profile-img {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            border: 3px solid rgba(255, 255, 255, 0.5);
+            background-color: #111;
+            margin-bottom: 10px;
+            object-fit: cover;
+        }
+
+        .joki-wrapper {
+            width: 90%;
+            max-width: 480px;
+            margin-bottom: 50px;
+        }
+
+        /* Checkbox Tersembunyi */
+        .toggle-input { display: none; }
+
+        /* Tombol Utama & Sub-Menu */
+        .btn-main, .btn-sub {
+            display: block;
+            background: rgba(255, 255, 255, 0.2);
+            border: 1px solid rgba(255, 255, 255, 0.4);
+            color: white;
+            padding: 16px;
+            border-radius: 50px;
+            text-align: center;
+            font-weight: 600;
+            cursor: pointer;
+            margin-top: 10px;
+            backdrop-filter: blur(8px);
+            transition: 0.3s;
+            user-select: none;
+        }
+
+        .btn-sub {
+            background: rgba(255, 255, 255, 0.1);
+            font-size: 14px;
+            padding: 12px;
+            border-radius: 30px;
+            width: 90%;
+            margin: 8px auto 0;
+        }
+
+        /* Kontainer List Harga */
+        .content-collapse {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.4s ease-out;
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* Logika Klik */
+        .toggle-input:checked + .btn-main + .content-collapse,
+        .toggle-input:checked + .btn-sub + .content-collapse {
+            max-height: 2000px; 
+            padding: 5px 0;
+        }
+
+        .price-box {
+            background: rgba(0, 0, 0, 0.2);
+            border-radius: 15px;
+            margin: 5px 15px;
+            padding: 10px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .price-item {
+            display: flex;
+            justify-content: space-between;
+            padding: 10px 15px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+            font-size: 13px;
+        }
+
+        .price-item:last-child { border-bottom: none; }
+
+        .wa-order {
+            display: block;
+            background: #25d366;
+            color: white;
+            text-align: center;
+            text-decoration: none;
+            padding: 12px;
+            border-radius: 50px;
+            margin: 10px 15px;
+            font-size: 13px;
+            font-weight: bold;
+        }
+
+        .note {
+            font-size: 11px;
+            font-style: italic;
+            text-align: center;
+            padding: 10px;
+            opacity: 0.8;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="profile-container">
+        <img src="https://via.placeholder.com/100" alt="ZENITH Logo" class="profile-img">
+        <h1>ZENITH STR</h1>
+        <p>100% Aman & Trusted</p>
+    </div>
+
+    <div class="joki-wrapper">
+        
+        <input type="checkbox" id="blox-main" class="toggle-input">
+        <label for="blox-main" class="btn-main">JOKI BLOX FRUIT ▼</label>
+        
+        <div class="content-collapse">
+            <input type="checkbox" id="blox-lvl" class="toggle-input">
+            <label for="blox-lvl" class="btn-sub">Joki Level</label>
+            <div class="content-collapse price-box">
+                <div class="price-item"><span>Lv 1 - 250</span> <span>Rp 10.000</span></div>
+                <div class="price-item"><span>Lv 300 - 500</span> <span>Rp 15.000</span></div>
+                <div class="price-item"><span>Lv 600 - 720</span> <span>Rp 20.000</span></div>
+                <div class="price-item"><span>Lv 800 - 950</span> <span>Rp 25.000</span></div>
+                <div class="price-item"><span>Lv 999 - MAX</span> <span>Rp 30.000</span></div>
+                <a href="https://wa.me/628xxxx" class="wa-order">Order Joki Level</a>
+            </div>
+
+            <input type="checkbox" id="blox-belly" class="toggle-input">
+            <label for="blox-belly" class="btn-sub">Joki Belly</label>
+            <div class="content-collapse price-box">
+                <div class="price-item"><span>1M Belly</span> <span>Rp 5.000</span></div>
+                <div class="price-item"><span>2M Belly</span> <span>Rp 10.000</span></div>
+                <div class="price-item"><span>3M Belly</span> <span>Rp 15.000</span></div>
+                <div class="note">*Harga berbeda di setiap Sea</div>
+                <a href="https://wa.me/628xxxx" class="wa-order">Order Joki Belly</a>
+            </div>
+
+            <input type="checkbox" id="blox-race" class="toggle-input">
+            <label for="blox-race" class="btn-sub">Joki Race</label>
+            <div class="content-collapse price-box">
+                <div class="price-item"><span>Race Human</span> <span>Rp 5.000</span></div>
+                <div class="price-item"><span>Race Shark</span> <span>Rp 10.000</span></div>
+                <div class="price-item"><span>Race Mink</span> <span>Rp 15.000</span></div>
+                <div class="price-item"><span>Race Angel</span> <span>Rp 10.000</span></div>
+                <div class="price-item"><span>Race Cyborg</span> <span>Rp 15.000</span></div>
+                <div class="price-item"><span>Race Ghoul</span> <span>Rp 15.000</span></div>
+                <div class="price-item"><span>Race Draco</span> <span>Rp 35.000</span></div>
+                <a href="https://wa.me/628xxxx" class="wa-order">Order Joki Race</a>
+            </div>
+
+            <a href="https://wa.me/628xxxx" class="btn-sub" style="text-decoration:none">Joki Pedang (PM Admin)</a>
+            <a href="https://wa.me/628xxxx" class="btn-sub" style="text-decoration:none">Joki Misi (PM Admin)</a>
+            <a href="https://wa.me/628xxxx" class="btn-sub" style="text-decoration:none">Joki Level Buah (PM Admin)</a>
+        </div>
+
+        <input type="checkbox" id="fish-main" class="toggle-input">
+        <label for="fish-main" class="btn-main">JOKI FISH IT ▼</label>
+        
+        <div class="content-collapse">
+            <input type="checkbox" id="fish-rod" class="toggle-input">
+            <label for="fish-rod" class="btn-sub">Joki Rod</label>
+            <div class="content-collapse price-box">
+                <div class="price-item"><span>Rod Goshfin</span> <span>Rp 10.000</span></div>
+                <div class="price-item"><span>Rod Element</span> <span>Rp 25.000</span></div>
+                <a href="https://wa.me/628xxxx" class="wa-order">Order Rod</a>
+            </div>
+
+            <input type="checkbox" id="fish-coin" class="toggle-input">
+            <label for="fish-coin" class="btn-sub">Joki Coin</label>
+            <div class="content-collapse price-box">
+                <div class="price-item"><span>1M Coin</span> <span>Rp 5.000</span></div>
+                <div class="price-item"><span>2M Coin</span> <span>Rp 10.000</span></div>
+                <div class="price-item"><span>3M Coin</span> <span>Rp 12.000</span></div>
+                <div class="price-item"><span>4M Coin</span> <span>Rp 15.000</span></div>
+                <div class="price-item"><span>5M Coin</span> <span>Rp 20.000</span></div>
+                <a href="https://wa.me/628xxxx" class="wa-order">Order Coin</a>
+            </div>
+
+            <input type="checkbox" id="fish-batu" class="toggle-input">
+            <label for="fish-batu" class="btn-sub">Joki Batu Penyihir</label>
+            <div class="content-collapse price-box">
+                <div class="price-item"><span>10 Batu</span> <span>Rp 3.000</span></div>
+                <div class="price-item"><span>20 Batu</span> <span>Rp 6.000</span></div>
+                <div class="price-item"><span>30 Batu</span> <span>Rp 10.000</span></div>
+                <div class="note">*Selebihnya PM Admin</div>
+                <a href="https://wa.me/628xxxx" class="wa-order">Order Batu</a>
+            </div>
+
+            <input type="checkbox" id="fish-sc" class="toggle-input">
+            <label for="fish-sc" class="btn-sub">Secret Tumbal (SC) ▼</label>
+            <div class="content-collapse price-box">
+                <div class="price-item"><span>Sotong</span> <span>Rp 3.000</span></div>
+                <div class="price-item"><span>The Worm</span> <span>Rp 6.000</span></div>
+                <div class="price-item"><span>Orca</span> <span>Rp 9.000</span></div>
+                <div class="price-item"><span>Whale</span> <span>Rp 12.000</span></div>
+                <div class="price-item"><span>King Jelly</span> <span>Rp 14.000</span></div>
+                <div class="price-item"><span>Hiu Blob</span> <span>Rp 3.000</span></div>
+                <div class="price-item"><span>Mossasaurus</span> <span>Rp 8.000</span></div>
+                <div class="note">*Dan lain-lain PM Admin</div>
+                <a href="https://wa.me/628xxxx" class="wa-order">Order SC Tumbal</a>
+            </div>
+
+            <a href="https://wa.me/628xxxx" class="btn-sub" style="text-decoration:none">Selesaikan Misi (15k - PM Admin)</a>
+        </div>
+
+        <a href="https://wa.me/628xxxx" class="btn-main" style="margin-top: 30px; background: #25d366; border:none;">Hubungi Admin (WhatsApp)</a>
+        <a href="#" class="btn-main" style="opacity: 0.8;">Instagram</a>
+
+    </div>
+
+</body>
+</html>
